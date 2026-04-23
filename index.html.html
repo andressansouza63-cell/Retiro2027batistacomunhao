@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição Retiro 2027 - Batista Comunhão</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --azul-escuro: #0a1e3c;
+            --azul-principal: #1a3a5f;
+            --azul-claro: #3a7bd5;
+            --branco: #ffffff;
+            --cinza-fundo: #f4f7f9;
+            --alerta: #d9534f;
+            --sucesso: #28a745;
+            --whatsapp: #25d366;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            color: var(--azul-escuro);
+            background-color: var(--branco);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; text-transform: uppercase; letter-spacing: 1px; }
+
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+        header { padding: 30px 0; text-align: center; border-bottom: 1px solid #eee; }
+        header h1 { font-size: 1.2rem; font-weight: 700; color: var(--azul-principal); }
+
+        .hero { padding: 50px 0; text-align: center; background: linear-gradient(to bottom, #fdfdfd, #f4f7f9); }
+        .hero h2 { font-size: 2.5rem; color: var(--azul-escuro); margin-bottom: 10px; }
+        
+        .btn-link {
+            display: inline-block;
+            padding: 12px 24px;
+            margin: 5px;
+            text-decoration: none;
+            color: var(--azul-principal);
+            border: 1.5px solid var(--azul-principal);
+            border-radius: 5px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+        .btn-link:hover { background: var(--azul-principal); color: var(--branco); }
+
+        .grid-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 30px 0; text-align: center;
+        }
+        .info-card { padding: 20px; background: #fff; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-top: 4px solid var(--azul-claro); }
+
+        .pricing { display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 50px; }
+        .card {
+            flex: 1;
+            min-width: 300px;
+            padding: 30px;
+            border: 1px solid #e1e8ed;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .card.destaque { border: 2.5px solid var(--alerta); background: #fffcfc; }
+        .price-tag { font-size: 2rem; font-weight: 800; color: var(--azul-principal); margin: 10px 0; }
+        
+        .aviso-vermelho {
+            color: var(--alerta);
+            font-weight: 700;
+            font-size: 1rem;
+            display: block;
+            margin-top: 10px;
+            text-transform: uppercase;
+        }
+
+        .form-section { background: var(--cinza-fundo); padding: 60px 0; }
+        .form-box {
+            max-width: 650px;
+            margin: 0 auto;
+            background: var(--branco);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+        
+        .row { display: flex; gap: 15px; margin-bottom: 15px; }
+        .field { flex: 1; margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: 700; font-size: 0.85rem; }
+        input, select { width: 100%; padding: 12px; border: 1px solid #ced4da; border-radius: 6px; font-family: 'Lato', sans-serif; font-size: 1rem; }
+        
+        .btn-enviar {
+            width: 100%;
+            padding: 20px;
+            background: var(--whatsapp);
+            color: var(--branco);
+            border: none;
+            border-radius: 8px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+
+        .caixa-regras { margin-top: 30px; padding: 25px; background: #ffffff; border-radius: 10px; border: 1px solid #eee; }
+        .pix-destaque { background: #fdf2f2; padding: 15px; border-radius: 8px; border-left: 5px solid var(--alerta); margin-bottom: 20px; }
+        .reembolso-box { text-align: center; margin: 20px 0; padding: 20px; border: 2px dashed #ccc; border-radius: 10px; }
+        .reembolso-box h4 { font-size: 1.4rem; color: var(--alerta); margin-bottom: 5px; }
+        .quitacao-box { background: #e9f7ef; padding: 20px; border-radius: 8px; text-align: center; border: 2px solid var(--sucesso); }
+        .quitacao-box h4 { font-size: 1.6rem; color: var(--sucesso); font-weight: 800; }
+        .aviso-tema { margin-top: 25px; padding: 20px; background: var(--azul-principal); color: white; border-radius: 8px; text-align: center; font-style: italic; font-size: 0.9rem; }
+
+        footer { padding: 40px 0; text-align: center; font-size: 0.8rem; color: #777; }
+        @media (max-width: 600px) { .row { flex-direction: column; } }
+    </style>
+</head>
+<body>
+
+    <header><div class="container"><h1>Igreja Batista Comunhão</h1></div></header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>RETIRO 2027</h2>
+            <p>06 a 09 de Fevereiro | Recanto Harmonia - Tremembé/SP</p>
+            <div>
+                <a href="https://www.instagram.com/batistacomunhaot/" target="_blank" class="btn-link">Instagram Igreja</a>
+                <a href="https://www.instagram.com/recantoharmoniaoficial/" target="_blank" class="btn-link">Conhecer o Local</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="grid-info">
+            <div class="info-card"><strong>Adulto</strong><br>R$ 350,00<br><small>ou 9x de R$ 38,89</small></div>
+            <div class="info-card"><strong>Criança (7-12)</strong><br>R$ 175,00<br><small>ou 9x de R$ 19,44</small></div>
+            <div class="info-card"><strong>Criança (até 6)</strong><br>Isento</div>
+            <div class="info-card"><strong>Upgrade Suíte</strong><br>+ R$ 400,00<br><small>ou 9x de R$ 44,44</small></div>
+        </div>
+
+        <div class="pricing">
+            <div class="card">
+                <h3>Inscrição Individual</h3>
+                <div class="price-tag">R$ 350,00</div>
+                <p><strong>Parcelamento: 9x de R$ 38,89</strong></p>
+                <p>Valor por pessoa. Inclui hospedagem comunitária e alimentação completa.</p>
+            </div>
+
+            <div class="card destaque">
+                <h3>Upgrade Suíte Família</h3>
+                <div class="price-tag">+ R$ 400,00</div>
+                <p><strong>Parcelamento: 9x de R$ 44,44 (Adicional)</strong></p>
+                <span class="aviso-vermelho">IMPORTANTE: O VALOR É SOMENTE DA SUÍTE. CADA PESSOA DEVE PAGAR À PARTE OS R$ 350,00 DE ALIMENTAÇÃO + LOCAL.</span>
+            </div>
+        </div>
+    </div>
+
+    <section class="form-section">
+        <div class="container">
+            <div class="form-box">
+                <h2 style="text-align: center; margin-bottom: 30px;">Confirmar Inscrição</h2>
+                <form id="formRetiro">
+                    <div class="field"><label>Nome Completo *</label><input type="text" id="nome" required></div>
+                    <div class="row">
+                        <div class="field"><label>E-mail *</label><input type="email" id="email" required></div>
+                        <div class="field"><label>WhatsApp *</label><input type="tel" id="whatsapp" required placeholder="(00) 00000-0000"></div>
+                    </div>
+                    <div class="row">
+                        <div class="field"><label>Gênero *</label><select id="genero" required><option value="">Selecione...</option><option value="Feminino">Feminino</option><option value="Masculino">Masculino</option></select></div>
+                        <div class="field"><label>Idade *</label><input type="number" id="idade" required></div>
+                    </div>
+                    <div class="field">
+                        <label>Tipo de Inscrição *</label>
+                        <select id="tipo_inscricao" required>
+                            <option value="">Selecione...</option>
+                            <option value="Adulto (R$ 350,00 ou 9x R$ 38,89)">Adulto (R$ 350,00 ou 9x R$ 38,89)</option>
+                            <option value="Criança 7-12 anos (R$ 175,00 ou 9x R$ 19,44)">Criança 7-12 anos (R$ 175,00 ou 9x R$ 19,44)</option>
+                            <option value="Criança até 6 anos (Isento)">Criança até 6 anos (Isento)</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label>Acomodação *</label>
+                        <select id="acomodacao" required>
+                            <option value="">Selecione...</option>
+                            <option value="Quarto Comunitário">Quarto Comunitário (Sem taxa adicional)</option>
+                            <option value="Suíte Família (+ R$ 400,00 ou 9x R$ 44,44)">Suíte Família (+ R$ 400,00 ou 9x R$ 44,44)</option>
+                        </select>
+                    </div>
+                    <div class="row">
+                        <div class="field"><label>Data de Pagamento *</label><select id="data_pag" required><option value="">Dia...</option><option value="5">Todo dia 05</option><option value="10">Todo dia 10</option><option value="15">Todo dia 15</option><option value="20">Todo dia 20</option><option value="30">Todo dia 30</option></select></div>
+                        <div class="field"><label>Forma de Pagamento *</label><select id="forma_pag" required><option value="">Selecione...</option><option value="À Vista">À Vista</option><option value="Parcelado em 9x">Parcelado em 9X</option></select></div>
+                    </div>
+
+                    <button type="submit" class="btn-enviar">Confirmar Inscrição</button>
+
+                    <div class="caixa-regras">
+                        <div class="pix-destaque">
+                            <p><strong>CHAVE PIX: erobertocosta@gmail.com</strong></p>
+                            <p>⚠️ NÃO ENVIAR PARA O PIX DA IGREJA.</p>
+                            <p style="margin-top: 8px; font-weight: 800;">IMPORTANTE: Descreva no comprovante qual parcela está pagando (ex: 1ª Parcela).</p>
+                        </div>
+                        <p style="text-align: center; font-weight: 700;">Enviar comprovante para Andressa: (11) 95967-2236</p>
+                        <div class="reembolso-box">
+                            <h4>REEMBOLSO: 100% ATÉ 3 MESES ANTES</h4>
+                            <p>(Até 06/11/2026). Após esta data, não haverá reembolso.</p>
+                        </div>
+                        <div class="quitacao-box">
+                            <p>PRAZO MÁXIMO</p>
+                            <h4>QUITAÇÃO TOTAL: ATÉ 30/01/2027</h4>
+                        </div>
+                        <div class="aviso-tema">O Tema do Retiro e os Horários de Entrada/Saída serão informados posteriormente.</div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer><p>© 2027 Igreja Batista Comunhão - Taubaté/SP</p></footer>
+
+    <script>
+        document.getElementById('formRetiro').addEventListener('submit', function(e) {
+            if (!this.checkValidity()) return;
+            e.preventDefault();
+            const msg = `*NOVA INSCRIÇÃO - RETIRO 2027*%0A%0A` +
+                        `*Nome:* ${document.getElementById('nome').value}%0A*Idade:* ${document.getElementById('idade').value}%0A` +
+                        `*Inscrição:* ${document.getElementById('tipo_inscricao').value}%0A` +
+                        `*Acomodação:* ${document.getElementById('acomodacao').value}%0A` +
+                        `*Dia Pagamento:* ${document.getElementById('data_pag').value}%0A` +
+                        `*Forma:* ${document.getElementById('forma_pag').value}%0A%0A` +
+                        `_Enviando comprovante da parcela._`;
+            window.open(`https://wa.me/5511959672236?text=${msg}`, '_blank');
+        });
+    </script>
+</body>
+</html>
